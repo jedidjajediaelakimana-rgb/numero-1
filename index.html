@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14213D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="EasyDouanes">
+<title>EasyDouanes – Suivi des dossiers</title>
+<meta name="claude:search" content="Application de suivi de dossiers de dédouanement en 17 étapes, avec espace client et espace Easy Douane. On y dépose les documents, suit la progression et valide chaque étape. Style tableau de bord marine, crème et corail ; proche d’un outil de suivi de commandes ou de workflow.">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style-1.css">
+<link rel="stylesheet" href="css/style-2.css">
+<link rel="stylesheet" href="css/style-3.css">
+<link rel="stylesheet" href="css/style-4.css">
+</head>
+<body>
+<noscript><div style="padding:16px;font:16px sans-serif">JavaScript est requis pour utiliser EasyDouanes.</div></noscript>
+<div id="login" class="login"><div class="lt-strip"><span>Suivi de dossiers de dédouanement</span><span>📍 Hotel Source du Nil, bureau 120</span> <span>📞 <a href="tel:+25769383838" style="color:inherit">+257 69383838</a></span> <span>✉️ <a href="mailto:easydouanes@gmail.com" style="color:inherit">easydouanes@gmail.com</a></span></div>
+<header class="lt-nav"><img id="lg1" alt="EasyDouanes"><nav><a href="#acces">Accueil</a><a href="#pourquoi">Pourquoi nous</a><a href="#etapes">Les étapes</a><a href="#nouvelles">Les nouvelles</a></nav><button class="btn sm sec lgb" data-action="lang" data-notr></button><a class="btn" href="#acces">Accéder à mon espace</a></header>
+<section class="rh"><svg class="rh-art" viewBox="0 200 1200 100" aria-hidden="true"><path d="M0 250l640 38 560-65v12L640 300 0 262z" fill="#FF5A4E"/><path d="M0 300v-38l640 38 560-65v65z" style="fill:var(--card)"/></svg>
+<svg class="rh-plane" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c4a7a"/><stop offset="1" stop-color="#e8946c"/></linearGradient></defs><circle cx="100" cy="100" r="96" fill="url(#pl)" stroke="#FF5A4E" stroke-width="8"/><g fill="#ffffff55"><ellipse cx="60" cy="150" rx="40" ry="10"/><ellipse cx="140" cy="165" rx="45" ry="9"/></g><g transform="rotate(-18 100 100)" fill="#fff"><ellipse cx="100" cy="100" rx="62" ry="9"/><path d="M96 100 70 58h14l32 42zM96 100l-26 42h14l32-42z"/><path d="M50 100 38 76h10l20 24z"/></g></svg><div class="rh-in"><div><span class="rk">Dédouanement · Suivi en temps réel</span><h1>Un suivi fiable de vos dossiers, du Proforma à l’archivage !</h1><p>Chaque étape est horodatée. Vous voyez toujours où en est votre dossier, à qui c’est le tour d’agir, et ce qu’EasyDouanes a validé.</p><div class="rb"><a class="btn" href="#acces">Accéder à mon espace</a><a class="btn wh" href="#etapes">Voir les étapes</a></div></div>
+<div class="lbox" id="acces"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn sec" data-action="mode" data-m="fc">Espace client</button><button class="btn sec" data-action="mode" data-m="fa">Espace Easy Douane</button></div><div id="fc" class="hidden" style="margin-top:16px"><h2>Suivez votre dossier</h2><label for="pin">Votre code PIN</label><input type="password" id="pin" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false"><button class="btn" style="width:100%;margin-top:12px" data-action="client">Entrer</button></div><div id="fa" class="hidden" style="margin-top:16px"><h2>Espace Easy Douane</h2><label for="lid">Email</label><input type="text" id="lid" inputmode="email" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false"><label for="cd">Mot de passe</label><input type="password" id="cd" autocomplete="current-password"><button class="btn" style="width:100%;margin-top:12px" data-action="login">Entrer</button></div><div class="ferr" id="er" role="alert"></div></div></div>
+</section>
+<div class="rt"><div class="n"><i>🛃</i>Dédouanement →</div><div class="r"><i>📍</i>Suivi en temps réel →</div></div>
+<section class="ls" id="pourquoi"><div class="lsplit"><div><span class="lk">Pourquoi nous faire confiance</span><h2>Des dossiers clairs, sans surprise</h2><ul class="chk"><li>Chaque étape est datée : vous savez exactement quand elle a été faite.</li><li>Un bandeau indique à qui c’est le tour : vous ou EasyDouanes.</li><li>Vos documents sont rangés par étape, avec aperçu et téléchargement.</li><li>Des commentaires clairs de l’agent sur les étapes de suivi.</li></ul></div>
+<div><div class="photo" role="img" aria-label="Camions devant une pile de conteneurs au coucher du soleil"></div><div class="stats"><div><b>17</b><span>étapes suivies</span></div><div><b>100 %</b><span>horodaté</span></div><div><b>24/7</b><span>consultable</span></div><div><b>2</b><span>espaces : client et EasyDouanes</span></div></div></div></div></section>
+<section class="ls" id="etapes" style="padding-top:0"><span class="lk">Comment ça marche</span><h2>Votre dossier en 4 temps</h2><div class="phases"><div class="ph"><b>01</b><span>Proforma</span><div class="mut">Vous déposez le document et le dossier est créé.</div></div><div class="ph"><b>02</b><span>Documents et déclaration</span><div class="mut">Assurance, D.I., licence, documents de base.</div></div><div class="ph"><b>03</b><span>Paiements et enlèvement</span><div class="mut">Quittances, bon à enlever, plomb, port.</div></div><div class="ph"><b>04</b><span>Déchargement et archivage</span><div class="mut">Suivi, PV signé, dossier archivé.</div></div></div></section>
+<section class="ls" id="nouvelles" style="padding-top:0"><span class="lk">Les nouvelles</span><h2>Nouvelles de nos clients</h2><div class="grid" id="nl"></div></section>
+<footer class="lft"><div style="display:flex;gap:18px;flex-wrap:wrap;margin-bottom:8px"><span>📍 Hotel Source du Nil, bureau 120</span> <span>📞 <a href="tel:+25769383838" style="color:inherit">+257 69383838</a></span> <span>✉️ <a href="mailto:easydouanes@gmail.com" style="color:inherit">easydouanes@gmail.com</a></span></div>© EasyDouanes · Suivi des dossiers</footer></div>
+<div id="pinscr" class="hidden pinscr"><div class="pin-wrap"><div class="pin-hero"><h1>Votre marchandise, suivie à chaque étape.</h1><p>Suivi de dossiers de dédouanement</p></div><div class="pbox"><img id="lg3" class="pin-logo" alt="EasyDouanes"><h2>Code PIN personnel</h2><p class="mut">Saisissez votre code PIN pour identifier l’utilisateur actif et débloquer vos droits.</p><label for="pinp">Votre code PIN</label><input type="password" id="pinp" inputmode="text" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false"><button class="btn" style="width:100%;margin-top:12px" data-action="pin">Valider</button><button class="btn sec" style="width:100%;margin-top:8px" data-action="pinback">Retour</button><div class="ferr" id="pine" role="alert"></div></div></div></div>
+<div id="app" class="hidden"><div class="top"><img id="lg2" alt="EasyDouanes"><b>Suivi des dossiers</b><span class="sp"></span><span class="who" id="who"></span><span class="mut" id="sv" style="color:#b9c3d8" aria-live="polite"></span><div class="tbn"><button class="btn sm hidden" id="brf" data-action="refus" data-notr title="Envois refusés"></button><button class="btn sm hidden" id="bcf" data-action="conflits" data-notr title="Conflits d’édition"></button><button class="btn sm sec lgb" data-action="lang" data-notr></button><button class="btn sm sec" data-action="news">Les nouvelles</button><button class="btn sm sec hidden" id="bnt" data-action="notifs" data-notr>🔔 0</button><button class="btn sm sec hidden" id="bau" data-action="audit">Audit</button><button class="btn sm sec hidden" id="bms" data-action="msgs">Messages clients</button><button class="btn sm sec hidden" id="bpn" data-action="pins">Accès &amp; PIN</button><button class="btn sm sec hidden" id="bmc" data-action="mymsg">Écrire à Easy Douane</button><button class="btn sm sec hidden" id="bcl" data-action="clients">Clients</button><button class="btn sm sec" data-action="pwd" id="bpw">Mot de passe</button><input type="text" id="bq" class="hidden" placeholder="Rechercher un dossier" style="width:200px"><button class="btn sm sec" data-action="switch">Se déconnecter</button></div></div><div class="wrap" id="main"></div></div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite" title="Cliquer pour fermer"></div>
+<dialog id="cf"><p id="cft" style="margin:0"></p><form method="dialog"><button class="btn sec" value="n">Annuler</button><button class="btn" value="y" id="cfy">Confirmer</button></form></dialog>
+<dialog id="pwd"><h3>Changer mon mot de passe</h3><label>Nouveau mot de passe (8 caractères minimum)</label><input type="password" id="pw1" autocomplete="new-password"><div class="ferr" id="pwe" role="alert"></div><div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px"><button class="btn sec" data-action="pwclose">Annuler</button><button class="btn" data-action="pwsave">Enregistrer</button></div></dialog>
+<dialog id="pv"><div class="row"><b id="pvt" style="word-break:break-all"></b><button class="btn sm sec" data-action="closepv">Fermer</button></div><div id="pvb"></div></dialog>
+
+<div class="dock" style="left:8px"><span id="clk"></span><select id="lang" aria-label="Langue"><option value="fr">FR</option><option value="en">EN</option></select><button id="thm" aria-label="Mode sombre ou clair">🌓</button></div>
+<div class="dock dock-nav" style="right:8px"><button data-go="-1,0" id="gl" aria-label="Gauche">◀</button><button data-go="0,-1" aria-label="Monter">▲</button><button data-go="0,1" aria-label="Descendre">▼</button><button data-go="1,0" id="gr" aria-label="Droite">▶</button></div>
+
+<script src="js/lib/supabase.js"></script>
+<script src="js/logo.js"></script>
+<script src="js/config.js"></script>
+<script src="js/utilitaires.js"></script>
+<script src="js/etapes.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/documents.js"></script>
+<script src="js/ecrans.js"></script>
+<script src="js/actions.js"></script>
+<script src="js/langue.js"></script>
+<script src="js/roles-messages.js"></script>
+<script src="js/conflits.js"></script>
+<script src="js/lib/pdf-lib.js"></script>
+<script src="js/archivage.js"></script>
+<script src="js/connexion.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/accessibilite.js"></script>
+<script src="js/mise-a-jour.js"></script>
+</body>
+</html>

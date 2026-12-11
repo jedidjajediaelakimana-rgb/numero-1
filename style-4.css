@@ -1,0 +1,6 @@
+
+/* Ajouts : bandeau réseau/session, barre de mise à jour */
+.netbar{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;background:var(--warn);color:#fff;padding:7px 12px;font-size:13px;text-align:center}
+.netbar .btn{min-height:0;padding:4px 10px}
+.updbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;max-width:94vw;background:var(--navy);color:#fff;border-radius:12px;padding:8px 12px;font-size:13px;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+

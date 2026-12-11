@@ -1,0 +1,88 @@
+
+/* ===== Logo EasyDouanes plus visible ===== */
+.lt-nav{padding:10px 22px;gap:20px}
+.lt-nav img{height:88px;width:auto;background:#fff;border-radius:12px;padding:4px 10px}
+.top img{height:60px;width:auto;border-radius:12px;padding:4px 12px}
+.pin-logo{height:112px;width:auto;max-width:100%;background:#fff;border-radius:12px}
+
+/* ===== Smartphone ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+button,.btn,a,select,label.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+img{max-width:100%}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+.tbn{display:contents}
+.login,.pinscr{min-height:100vh}
+@supports (min-height:100dvh){.login,.pinscr{min-height:100dvh}}
+.dock{left:auto}
+.dock[style*="left"]{left:max(8px,env(safe-area-inset-left,0px))!important}
+.dock[style*="right"]{right:max(8px,env(safe-area-inset-right,0px))!important}
+@media (pointer:coarse){
+ ::-webkit-scrollbar{width:6px;height:6px}
+ .dock-nav{display:none!important}
+}
+@media (max-width:820px){
+ body{font-size:16px}
+ input[type=text],input[type=password],select,textarea{font-size:16px;min-height:46px}
+ textarea{min-height:96px}
+ .btn{min-height:46px}
+ .btn.sm{min-height:40px;padding:8px 13px;font-size:14px}
+ .tabs button{min-height:40px}
+ .wrap{padding:14px 12px 90px}
+ .card{padding:14px;border-radius:16px}
+ .toast{bottom:calc(74px + env(safe-area-inset-bottom,0px));font-size:14px}
+ dialog{width:94vw;max-height:92vh;overflow:auto;padding:14px}
+ @supports (max-height:1dvh){dialog{max-height:92dvh}}
+ dialog form{flex-wrap:wrap}
+ dialog form .btn{flex:1 1 140px}
+ #pvb iframe{height:62vh}
+ /* barre du haut de l'application : titre + statut, puis boutons en ligne défilante */
+ .top{position:static;padding:10px 12px;gap:8px 10px}
+ .top .sp{display:none}
+ .top img{order:1;height:52px;padding:3px 8px}
+ .top b{order:2;flex:1;min-width:0;font-size:14px}
+ #sv{order:3;font-size:12px;max-width:52%;text-align:right}
+ .who{order:4;flex:1 0 100%;font-size:12.5px}
+ .tbn{display:flex;order:5;width:100%;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .tbn::-webkit-scrollbar{display:none}
+ .tbn>*{flex:none}
+ #bq{width:170px!important}
+ /* page d'accueil */
+ .lt-strip{padding:7px 14px;gap:4px 14px;font-size:12px}
+ .lt-nav{padding:8px 14px;gap:10px;justify-content:space-between}
+ .lt-nav img{height:80px}
+ .lt-nav .btn{padding:10px 12px;font-size:13px}
+ .lt-nav a.btn{display:none}
+ .rh-in{padding:26px 16px min(30vw,260px);gap:22px}
+ .rb .btn{flex:1 1 auto;text-align:center}
+ .lbox{padding:16px}
+ .rt{padding:0 12px}
+ .rt div{flex:1;width:auto;padding:14px 10px;font-size:13px}
+ .ls{padding:30px 16px}
+ .photo{height:180px}
+ .stats div{padding:18px 14px}.stats b{font-size:26px}
+ .hero{padding:18px;border-radius:20px}
+ .kpis{gap:14px 22px}.kpis b{font-size:20px}
+ .ban{padding:16px;border-radius:16px}
+ .step{gap:8px}
+ .step .dot{width:28px;height:28px;font-size:11px}
+ .file{gap:8px}.file b{min-width:100%}.file .btn{flex:1 1 auto;text-align:center}
+ /* écran PIN */
+ .pinscr{padding:16px}
+ .pbox{padding:20px}
+ .pin-logo{height:92px}
+ .pin-hero h1{font-size:26px}
+ /* petits boutons du bas */
+ .dock{padding:5px 6px}
+ .dock button,.dock select{min-height:38px;min-width:38px}
+ #clk{display:none}
+ .eye button{width:42px;height:42px;right:2px}
+ /* fond fixe : « background-attachment:fixed » est ignoré sur iPhone, on utilise une couche fixe */
+ body:has(#app:not(.hidden)){background:var(--bg)}
+ body:has(#app:not(.hidden))::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--vel),var(--vel)),var(--fondo) center top/cover no-repeat}
+}
+@media (max-width:480px){
+ .ph{padding:14px}.ph b{font-size:22px}
+ .rt div i{font-size:22px}
+}
+
